@@ -3,7 +3,7 @@ import { dirname, join } from "node:path";
 
 const here: string = dirname(process.argv[1] ?? ".");
 const fallbackLine: string =
-  'Ho ho, sorry I\'m late, kid — your dog read me the "Beware of Dog" sign, then charged me a cookie to pass.\n';
+  'Ho ho, sorry I\'m late, kid — your dog made me read the "Beware of Dog" sign and charged me a cookie.\n';
 
 let line: string;
 try {
